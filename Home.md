@@ -1,6 +1,8 @@
-##Welcome to _SurveyMonkey_ Owin
+##Welcome to SurveyMonkey Owin
 #####You Can Use the following Code to Authenticate your Web Application Users with their SurveyMonkey Accounts.
 ___
+
+####Getting started
 ```c#
     app.UseSurveyMonkeyAuthentication(
         clientId: "Your Survey Monkey Client Id",
