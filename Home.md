@@ -1,10 +1,10 @@
 ##Welcome to the SurveyMonkey Owin wiki!
 ___
     app.UseSurveyMonkeyAuthentication(
-        clientId: ConfigurationManager.AppSettings["survey_monkey_clientId"],
-        clientSecret: ConfigurationManager.AppSettings["survey_monkey_clientSecret"],
-        callbackPath: ConfigurationManager.AppSettings["survey_monkey_redirectUri"],
-        apiKey: ConfigurationManager.AppSettings["survey_monkey_api_key"],
+        clientId: "Your Survey Monkey Client Id",
+        clientSecret: "Your Survey Monkey Client Secret",
+        callbackPath: "Your Survey Monkey redirect Uri",
+        apiKey: "Your Survey Monkey API Key",
         displayName: "SurveyMonkey",
         domain: "api.SurveyMonkey.net",
         userInfoPath: "/v{0}/users/me",
