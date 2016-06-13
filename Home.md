@@ -1,6 +1,5 @@
 ##Welcome to the SurveyMonkey Owin
-
-Sample Code
+###You Can Use the following Sample Code to Authenticate with SurveyMonkey Oauth 
 ___
 ```c#
     app.UseSurveyMonkeyAuthentication(
