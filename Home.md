@@ -1,4 +1,6 @@
 ##Welcome to the SurveyMonkey Owin wiki!
+
+Sample Code
 ___
     app.UseSurveyMonkeyAuthentication(
         clientId: "Your Survey Monkey Client Id",
