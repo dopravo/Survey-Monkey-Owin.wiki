@@ -1,4 +1,4 @@
-##Welcome to the SurveyMonkey Owin wiki!
+##Welcome to the SurveyMonkey Owin
 
 Sample Code
 ___
