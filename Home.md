@@ -1,5 +1,5 @@
 ##Welcome to SurveyMonkey Owin
-######You Can Use the following Code to Authenticate with SurveyMonkey Oauth in an MVC Application.
+######> > > > > > You Can Use the following Code to Authenticate your Web Application Users with their SurveyMonkey Accounts> > > > > > .
 ___
 ```c#
     app.UseSurveyMonkeyAuthentication(
