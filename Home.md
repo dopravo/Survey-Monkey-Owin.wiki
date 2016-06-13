@@ -2,7 +2,7 @@
 
 Sample Code
 ___
-```C#
+```c#
     app.UseSurveyMonkeyAuthentication(
         clientId: "Your Survey Monkey Client Id",
         clientSecret: "Your Survey Monkey Client Secret",
