@@ -1,4 +1,4 @@
-##Welcome to the SurveyMonkey Owin
+##Welcome to SurveyMonkey Owin
 ######You Can Use the following Sample Code to Authenticate with SurveyMonkey Oauth 
 ___
 ```c#
