@@ -11,4 +11,4 @@
                 3,
                 "oauth/authorize",
                 "oauth/token"
-            );
+    );
