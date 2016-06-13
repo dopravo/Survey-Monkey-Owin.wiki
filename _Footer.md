@@ -1,1 +1,1 @@
-For any Inquires please leave a comment on my account [Rahma Samaron](https://github.com/RahmaSamaron))
+For any Inquires please leave a comment on my account [Rahma Samaron](https://github.com/RahmaSamaron)
