@@ -1,8 +1,9 @@
 ##Welcome to SurveyMonkey Owin
-#####You Can Use the following Code to Authenticate your Web Application Users with their SurveyMonkey Accounts.
 ___
 
 ####Getting started
+1 Create a new Asp.net Application.
+2 in the Startup.Auth, in the App_Start Folder, add the following Code to Authenticate your Web Application Users with their SurveyMonkey Accounts.
 ```c#
     app.UseSurveyMonkeyAuthentication(
         clientId: "Your Survey Monkey Client Id",
