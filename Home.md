@@ -1,6 +1,6 @@
 ##Welcome to the SurveyMonkey Owin wiki!
 
-app.UseSurveyMonkeyAuthentication(
+    app.UseSurveyMonkeyAuthentication(
                 ConfigurationManager.AppSettings["survey_monkey_clientId"],
                 ConfigurationManager.AppSettings["survey_monkey_clientSecret"],
                 ConfigurationManager.AppSettings["survey_monkey_redirectUri"],
