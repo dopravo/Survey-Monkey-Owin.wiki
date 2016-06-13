@@ -2,6 +2,7 @@
 
 Sample Code
 ___
+```C#
     app.UseSurveyMonkeyAuthentication(
         clientId: "Your Survey Monkey Client Id",
         clientSecret: "Your Survey Monkey Client Secret",
@@ -14,3 +15,4 @@ ___
         authorizationPath: "oauth/authorize",
         tokenPath: "oauth/token"
     );
+```
